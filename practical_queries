@@ -1,0 +1,19 @@
+create table menu_items(
+    item_id int PRIMARY KEY,
+    name varchar2(50) UNIQUE,
+    price int NOT NULL,
+    category varchar2(20)
+)
+
+INSERT INTO menu_items VALUES (109, 'Paneer Curry', 300, 'Veg');
+INSERT INTO menu_items VALUES (118, 'Chicken Fried Rice', 350, 'Non-Veg');
+INSERT INTO menu_items VALUES (127, 'Mexican Pizza', 450, 'Veg');
+
+
+update menu_items set price='500' where item_id='109';
+
+delete from menu_items where item_id='109';
+
+select AVG(price) as Avg_price from menu_items;
+
+select SUM(price) as Total_Sum from menu_items;
